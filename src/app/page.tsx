@@ -104,6 +104,7 @@ export default function Home() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline decoration-brand/40 underline-offset-4 hover:opacity-80"
+                  style={{ textDecoration: "underline" }}
                 >
                   najväčšiu slovenskú advokátsku kanceláriu
                 </a>
