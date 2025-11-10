@@ -39,7 +39,7 @@ export default function Home() {
           <div className="space-y-6">
             <h1 className="text-3xl font-semibold leading-tight tracking-tight text-brand sm:text-4xl md:text-5xl">
               Advokátska kancelária ECKER‑KÁN & PARTNERS
-            </h1>
+          </h1>
             <p className="text-lg text-black">
               Už viac ako 25 rokov našim klientom ponúkame právne služby najvyššej kvality vo všetkých právnych oblastiach.
             </p>
@@ -86,7 +86,7 @@ export default function Home() {
             </div>
           </ScrollAnimation>
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            <ScrollAnimation delay={100}>
+            <ScrollAnimation delay={100} className="lg:order-2">
               <div className="rounded-2xl border border-secondary p-6">
                 <h3 className="text-lg font-semibold text-brand">Tradícia</h3>
               <p className="mt-3 text-base leading-relaxed text-black">
@@ -94,7 +94,7 @@ export default function Home() {
               </p>
               </div>
             </ScrollAnimation>
-            <ScrollAnimation delay={200}>
+            <ScrollAnimation delay={200} className="lg:order-1">
               <div className="rounded-2xl border border-secondary p-6">
                 <h3 className="text-lg font-semibold text-brand">Stabilita</h3>
               <p className="mt-3 text-base leading-relaxed text-black">
@@ -105,7 +105,7 @@ export default function Home() {
               </p>
               </div>
             </ScrollAnimation>
-            <ScrollAnimation delay={300}>
+            <ScrollAnimation delay={300} className="lg:order-3">
               <div className="rounded-2xl border border-secondary p-6">
                 <h3 className="text-lg font-semibold text-brand">Skúsenosti</h3>
               <p className="mt-3 text-base leading-relaxed text-black">
@@ -262,6 +262,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-    </main>
+      </main>
   );
 }
