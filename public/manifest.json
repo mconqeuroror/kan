@@ -1,0 +1,17 @@
+{
+  "name": "ECKER-KÁN & PARTNERS",
+  "short_name": "ECKER-KÁN",
+  "description": "Advokátska kancelária Bratislava - právne služby najvyššej kvality",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#580c25",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+
