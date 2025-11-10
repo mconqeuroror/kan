@@ -98,7 +98,16 @@ export default function Home() {
               <div className="rounded-2xl border border-secondary p-6">
                 <h3 className="text-lg font-semibold text-brand">Stabilita</h3>
               <p className="mt-3 text-base leading-relaxed text-black">
-                Od svojho založenia sa advokátska kancelária ECKER-KÁN & PARTNERS vyprofilovala na najväčšiu slovenskú advokátsku kanceláriu.
+                Od svojho založenia sa advokátska kancelária ECKER-KÁN & PARTNERS vyprofilovala na{" "}
+                <a
+                  href="https://spectator.sme.sk/business/c/which-are-the-largest-law-firms-in-slovakia"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline decoration-brand/40 underline-offset-4 hover:opacity-80"
+                >
+                  najväčšiu slovenskú advokátsku kanceláriu
+                </a>
+                .
               </p>
               <p className="mt-3 text-base leading-relaxed text-black">
                 Advokátskej kancelárii ECKER-KÁN & PARTNERS prejavili počas jej dlhoročnej existencie dôveru stovky zahraničných a domácich klientov.
